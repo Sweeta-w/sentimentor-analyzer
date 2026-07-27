@@ -26,8 +26,7 @@ An end-to-end Natural Language Processing (NLP) pipeline built using Python, Sci
 ## 📂 Repository Structure
 
 ```text
-PROGREE/
-└── task1/
+task1/
     ├── app.py                  # Main Python training & inference script
     ├── Twitter_Data.csv        # Dataset containing unstructured text & labels
     ├── requirements.txt        # Project dependencies
@@ -36,3 +35,27 @@ PROGREE/
     ├── tfidf_vectorizer.pkl    # Fitted TF-IDF Vectorizer artifact
     ├── task-code.png           # Screenshot of project code implementation
     └── task-output.png         # Screenshot of terminal evaluation output
+```
+🚀 Quick Start & Usage
+1. Clone the Repository
+Bash
+git clone [https://github.com/YSweeta-w/sentimentor-analyzer.git](https://github.com/YOUR_USERNAME/nlp-sentiment-classifier.git)
+cd task1
+
+2. Install Dependencies
+Bash
+pip install -r requirements.txt
+3. Run the Application
+Bash
+python app.py
+
+# 👩‍💻 Author
+
+**Sweeta**
+
+GitHub:  
+https://github.com/Sweeta-w
+
+LinkedIn:  
+https://www.linkedin.com/in/sweeta-k-7103972a6/
+
